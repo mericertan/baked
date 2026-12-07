@@ -1,6 +1,9 @@
 name: Regular Checks - Project - UI
 
 on:
+  push:
+    branches:
+      - 'fix/align-vue-nitro-output'
   pull_request:
     branches:
       - main
